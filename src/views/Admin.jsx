@@ -323,10 +323,6 @@ seriesOrder: "${fm.seriesOrder}"
 
   return (
     <div className="container">
-      <div className={`${styles.floatingCircle} ${styles.circle1}`} />
-      <div className={`${styles.floatingCircle} ${styles.circle2}`} />
-      <div className={`${styles.floatingCircle} ${styles.circle3}`} />
-
       <h1 className="page-title">Admin</h1>
 
       <div className={styles.editorSection}>
