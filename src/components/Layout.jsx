@@ -1,5 +1,6 @@
 import Link from "next/link";
 import Logo from "./Logo";
+import SearchModal from "./SearchModal";
 
 export default function Layout({ children }) {
   return (
@@ -11,6 +12,7 @@ export default function Layout({ children }) {
             <Link href="/posts">posts</Link>
             <Link href="/works">works</Link>
             <Link href="/about">about</Link>
+            <SearchModal />
           </nav>
         </div>
       </header>

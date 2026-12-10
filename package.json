@@ -7,7 +7,8 @@
   "dev": "next dev",
   "sitemap": "node scripts/generate-sitemap.js",
   "rss": "node scripts/generate-rss.js",
-  "prebuild": "npm run sitemap && npm run rss",
+  "search": "node scripts/generate-search-index.js",
+  "prebuild": "npm run sitemap && npm run rss && npm run search",
   "build": "next build",
   "start": "next start",
   "lint": "next lint"

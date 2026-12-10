@@ -88,6 +88,7 @@ body {
 /* 네비게이션 */
 .main-nav {
   display: flex;
+  align-items: center;
   gap: 40px;
 }
 
@@ -315,7 +316,7 @@ a:hover, .post-link:hover {
   }
   
   .main-nav {
-    gap: 20px;
+    gap: 16px;
   }
 }
 
@@ -870,3 +871,63 @@ a:hover, .post-link:hover {
     max-width: 100%;
   }
 }
+
+/* ===== Search ===== */
+.search-btn {
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  color: var(--black);
+  display: inline-flex;
+  align-items: center;
+  transition: color 0.2s ease;
+}
+.search-btn:hover { color: var(--green); }
+
+.search-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  z-index: 2000; /* 헤더(1000)보다 위 */
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  padding: 12vh 16px 0;
+}
+.search-box {
+  width: 100%;
+  max-width: 560px;
+  max-height: 70vh;
+  overflow-y: auto;
+  background: var(--bg);
+  border: 1px solid var(--black);
+  padding: 16px;
+  box-sizing: border-box;
+}
+.search-box input {
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  font-size: 16px; /* iOS 확대 방지 */
+  color: var(--black);
+  background: none;
+  border: 0;
+  border-bottom: 1px solid var(--black);
+  padding: 8px 0;
+  outline: none;
+}
+.search-box input:focus { border-bottom-color: var(--green); }
+.search-box ul { list-style: none; margin: 12px 0 0; padding: 0; }
+.search-box li a { display: block; padding: 10px 0; }
+.search-box li + li { border-top: 0.5px solid rgba(0, 0, 0, 0.2); }
+.search-date {
+  margin-left: 8px;
+  font-family: var(--font-serif), serif;
+  font-style: italic;
+  font-size: 0.8rem;
+  opacity: 0.7;
+}
+.search-snip { display: block; font-size: 0.85rem; opacity: 0.7; margin-top: 4px; line-height: 1.5; }
+.search-box mark { background: var(--blue); color: #fff; padding: 0 1px; }
+.search-empty { margin-top: 12px; opacity: 0.6; }
