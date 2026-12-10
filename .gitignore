@@ -26,5 +26,6 @@ dist-ssr
 .vercel
 .env*.local
 public/images/
+public/search-index.json
 scripts/url-map.json
 .next
