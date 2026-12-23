@@ -77,7 +77,6 @@
 .shrunk .kind, .shrunk .summary { opacity: 0; }
 .shrunk .title { font-size: 18px; }
 
-/* 칸 안에서 위아래로 스크롤 */
 .open {
   overflow-x: hidden;
   overflow-y: auto;
@@ -87,6 +86,15 @@
 }
 .open .head { flex: 0 0 auto; gap: 12px; cursor: default; animation: fadeIn 0.4s ease 0.15s both; }
 .open .title { font-size: 34px; }
+.titleLink { color: inherit; text-decoration: none; }
+.titleLink:hover,
+.titleLink:focus-visible {
+  color: var(--black) !important;
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 6px;
+  outline: none;
+}
 .detail {
   flex: 0 0 auto;
   display: grid;
@@ -106,6 +114,7 @@
 .label { font-size: 13px; opacity: 0.75; }
 .links { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 28px; margin-top: 4px; }
 .links a { color: inherit; font-weight: 500; text-underline-offset: 4px; }
+.links a:hover { color: var(--black) !important; }
 
 .textOnly { grid-template-columns: minmax(0, 1fr); gap: 0; }
 .textOnly .info {

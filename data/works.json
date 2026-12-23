@@ -9,18 +9,20 @@
     "result": "",
     "image": "",
     "serviceUrl": "https://watcha2letter.yoonjang.me",
-    "postUrl": ""
+    "postUrl": "",
+    "repoUrl": "https://github.com/R5Z/watcha2letter"
   },
   {
     "id": "vhue",
     "kind": "Web app · PWA",
-    "title": "vhue",
+    "title": "Vhue",
     "summary": "타임라인 형식 감정 일기",
     "role": "기획 · 디자인 · 개발",
     "stack": "Next.js · TypeScript · Tailwind CSS · Dexie",
     "result": "",
     "image": "",
     "serviceUrl": "https://vhue.yoonjang.me",
-    "postUrl": ""
+    "postUrl": "",
+    "repoUrl": "https://github.com/R5Z/emo-journal-web"
   }
 ]

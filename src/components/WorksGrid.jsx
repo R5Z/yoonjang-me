@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import s from './WorksGrid.module.css';
 
 const DESKTOP_GROUP = 4;
@@ -26,20 +26,39 @@ function Cell({ work, state, onToggle, hideOnMobile }) {
   }
 
   const open = state === 'open';
+  const titleText = work.serviceUrl && open ? (
+    <a
+      className={`${s.title} ${s.titleLink}`}
+      href={work.serviceUrl}
+      target="_blank"
+      rel="noopener noreferrer"
+      onClick={(e) => e.stopPropagation()}
+    >
+      {work.title}
+    </a>
+  ) : (
+    <span className={s.title}>{work.title}</span>
+  );
+  const headInner = (
+    <>
+      <span className={s.kind}>{work.kind}</span>
+      <span className={s.titleBox}>
+        <span className={s.summary}>{work.summary}</span>
+        {titleText}
+      </span>
+    </>
+  );
   return (
     <div className={`${cls} ${s.work} ${s[state]}`}>
-      <button
-        type="button"
-        className={s.head}
-        onClick={onToggle}
-        aria-expanded={open}
-      >
-        <span className={s.kind}>{work.kind}</span>
-        <span className={s.titleBox}>
-          <span className={s.summary}>{work.summary}</span>
-          <span className={s.title}>{work.title}</span>
-        </span>
-      </button>
+      {open ? (
+        <div className={s.head} onClick={onToggle}>
+          {headInner}
+        </div>
+      ) : (
+        <button type="button" className={s.head} onClick={onToggle} aria-expanded={false}>
+          {headInner}
+        </button>
+      )}
       {open && (
         <div className={work.image ? s.detail : `${s.detail} ${s.textOnly}`}>
           {work.image && (
@@ -50,14 +69,14 @@ function Cell({ work, state, onToggle, hideOnMobile }) {
             <Field label="Stack" value={work.stack} />
             <Field label="Result" value={work.result} wide />
             <div className={s.links}>
-              {work.serviceUrl && (
+              {work.repoUrl && (
                 <a
-                  href={work.serviceUrl}
+                  href={work.repoUrl}
                   target="_blank"
                   rel="noopener noreferrer"
                   className={work.image ? undefined : s.button}
                 >
-                  Open Service
+                  Repo
                 </a>
               )}
               {work.postUrl && <a href={work.postUrl}>Read the Process</a>}
@@ -72,6 +91,13 @@ function Cell({ work, state, onToggle, hideOnMobile }) {
 function Group({ items }) {
   const [open, setOpen] = useState(null);
   const ref = useRef(null);
+
+  useEffect(() => {
+    if (open === null) return undefined;
+    const onKey = (e) => e.key === 'Escape' && setOpen(null);
+    document.addEventListener('keydown', onKey);
+    return () => document.removeEventListener('keydown', onKey);
+  }, [open]);
 
   const toggle = (i) => {
     const next = open === i ? null : i;
@@ -92,7 +118,11 @@ function Group({ items }) {
         };
 
   return (
-    <section ref={ref} className={s.group} style={style}>
+    <section
+      ref={ref}
+      className={s.group}
+      style={style}
+    >
       {items.map((it, i) => (
         <Cell
           key={it.work ? it.work.id : `empty-${it.index}`}
