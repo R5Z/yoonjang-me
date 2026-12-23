@@ -1,5 +1,5 @@
 ---
-title: "이렇게나 긴 환절기"
+title: "Such a long transitional season"
 date: "2026. 12. 09"
 tags: "blog, diary"
 slug: "struggle-in-nov"
@@ -7,9 +7,4 @@ imgUrl: "https://p4azsceyqhpy2nnp.public.blob.vercel-storage.com/IMG_7179.jpg"
 series: ""
 seriesOrder: ""
 ---
-<br><br>
-첫 번째 알람을 듣고 깼다가 다음 알람을 맞추면서 하루를 조금씩 포기한다. 나갈 일을 만들었다가 내일로 미뤘다가 영양소 고려해 정해놓은 혼자 먹을 점심 메뉴를 아주 간단한 것으로 변경하거나 생각을 정리하는 대신 집안일만 하기로 결정하면서. 그마저도 파트너가 돌아오면 멀쩡한 척 저녁 식사를 함께하고 운동을 가기도 하다가는 그것도 어려워서 다시 병원을 찾았다.
-<br><br>
-
-11월은 거의 집에서 보냈다. 잠을 많이 자고 더 잘 수 없다고 느껴질 때도 완전히 잊은 줄 알았던 예전 기억들이 떠올라 또 잠으로 도망가기도 했다. 당황스러울 정도로 자주 선명하게. 어떤 구간은 완전히 지나와서 뒤를 돌아봐도 보이지 않을 것 같았는데, 아직도 조금씩 발밑에 남아 걸린다. 잘 피해 다니다가 11월에는 계속 걸려서 넘어졌다. 그냥 엎어져 있자. 그랬더니 11월이 다 갔다.
-<br><br>
+<br><br>Waking up to the first alarm and setting the next, I gradually give up on the day. I make plans to go out, then postpone them until tomorrow; I change the lunch menu I had planned for myself, considering nutrition, to something very simple; or I decide to do only housework instead of organizing my thoughts. Even then, when my partner returns, I pretend to be fine to have dinner together and go to the gym, but even that becomes difficult, so I end up visiting the hospital again.<br><br> I spent most of November at home. Even when I slept so much that I felt I couldn&#39;t sleep anymore, old memories I thought I had completely forgotten would surface, causing me to escape back into sleep. They occurred frequently and vividly, to the point of being disconcerting. There were parts I thought I had completely passed and wouldn&#39;t see if I looked back, yet they still linger beneath my feet, catching my attention little by little. I used to manage to avoid them well, but in November, I kept tripping and falling. I decided to just lie there. And just like that, November was over.<br><br>
